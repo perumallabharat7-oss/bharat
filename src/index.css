@@ -1,0 +1,83 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-brand: #ff8c00;
+  --color-brand-dark: #e87500;
+  --color-brand-soft: #fff4e6;
+  --color-brand-border: #f5d8b8;
+  --color-ink: #292929;
+  --color-ink-muted: #5c5c5c;
+  --color-ink-subtle: #737373;
+  --color-surface-line: #ece7e1;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: var(--color-ink);
+    background-color: #ffffff;
+    scroll-behavior: smooth;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  code,
+  pre,
+  kbd {
+    font-family: var(--font-mono);
+  }
+}
+
+.orange-gradient-btn {
+  background-image: linear-gradient(135deg, #ff8c00 0%, #e87500 100%);
+}
+
+.orange-gradient-btn:hover {
+  background-image: linear-gradient(135deg, #ff991f 0%, #d46a00 100%);
+}
+
+/* Smooth subtle scrollbar for sidebar & code blocks */
+.slim-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.slim-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.slim-scroll::-webkit-scrollbar-thumb {
+  background: #e4ddd4;
+  border-radius: 9999px;
+}
+
+.slim-scroll::-webkit-scrollbar-thumb:hover {
+  background: #d2c8bc;
+}
+
+@media print {
+  header,
+  aside,
+  .no-print {
+    display: none !important;
+  }
+  main {
+    margin: 0 !important;
+    padding: 0 !important;
+    max-width: 100% !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #292929 !important;
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "LLM & RAG Complete Student Learning Notes",
+  "description": "An interactive educational dashboard covering Large Language Models, Retrieval-Augmented Generation, Java Spring Boot practical examples, quizzes, progress tracking, and a Gemini-powered AI study assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
